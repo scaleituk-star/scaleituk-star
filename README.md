@@ -1,70 +1,57 @@
-<div align="center">
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark-v2.png">
   <source media="(prefers-color-scheme: light)" srcset="assets/banner-light-v2.png">
   <img src="assets/banner-dark-v2.png" alt="Scale IT UK. Custom software and AI systems for ambitious UK businesses." width="100%"/>
 </picture>
 
-[Website](https://scaleituk.com) · [Book a free 30 minute call](https://calendly.com/scaleituk/30min) · [LinkedIn](https://www.linkedin.com/company/112292219/) · [Instagram](https://www.instagram.com/scaleituk/)
+**[Book a free 30 minute call](https://calendly.com/scaleituk/30min)** · [scaleituk.com](https://scaleituk.com)
 
-</div>
+## One director. One system. From first click to paid invoice.
 
-## We build the systems ambitious businesses run on
+The hand off is where the money leaks. One supplier builds the site. Another runs the ads. Nobody owns the follow up. Enquiries land at 9pm, get answered at 9am, and the job goes to whoever replied first.
 
-Scale IT UK designs, builds and runs custom software and AI systems for UK businesses that have outgrown off the shelf tools.
+I close that gap.
 
-Founded and led by **Raj Shekhar Parmar**, based in Stoke-on-Trent, working across the UK. You work directly with the person accountable for delivery. No account managers, no hand-offs, no disappearing after launch.
+I am **Raj Shekhar Parmar**. I founded Scale IT UK in Stoke-on-Trent and I run every build end to end, working with businesses across the UK. The person who scopes your job builds it, runs the advertising that feeds it, and answers for the numbers. No account managers. No hand offs. No disappearing after launch.
 
 Fixed scope in writing before work starts. Full code ownership in your name. Replies within two working hours.
 
-### Build
+## What I build
 
-Web apps, mobile apps, custom solutions and e-commerce platforms. Dashboards, portals, booking systems, stores and internal tools, designed around how your business actually works and built to scale with it.
+**Build the buying journey.** Web apps, mobile apps, custom solutions and e-commerce platforms built around how your business actually sells. Portals, dashboards, booking systems, quote engines and stores for products generic templates handle badly.
 
-Recent builds include custom Shopify storefronts with native cart, bundle builders and a 39-finish product configurator, quote engines, booking journeys and landlord and hospitality platforms, all mobile first and built to convert.
+<sub>Recent work includes custom Shopify storefronts with native cart and bundle builders, a 39 finish product configurator, quote engines and booking journeys.</sub>
 
-### Automate
+**Answer every enquiry.** AI agents and automation systems that answer, qualify, follow up and book, on web and WhatsApp, including out of hours. Connected to your calendar, CRM, quotes and invoices, so nothing depends on manual chasing. Checked before they act, so you can trust them with real customers.
 
-AI agents and automation systems that answer enquiries, qualify leads, follow up and book meetings, then connect the tools behind them. Forms, calendars, CRM, quotes, invoices and handovers running without manual chasing, including out of hours web and WhatsApp enquiries.
+**Buy demand you can measure.** Paid advertising pointed at pages built for it, tracked to calls, forms and orders. Not clicks. The advert, the page and the follow up are one system, so the promise matches the experience.
 
-### Grow
+<sub>React · Next.js · TypeScript · Node.js · PostgreSQL · React Native · Shopify · Stripe · OpenAI · Claude · n8n · WhatsApp Business</sub>
 
-Paid advertising connected to the product and the follow-up, so spend is tracked to calls, forms and orders, not clicks. Google and Meta campaigns with dedicated landing pages, improved every week.
+## Proof you can inspect
 
-## Built with
-
-React · Next.js · TypeScript · Node.js · PostgreSQL · React Native · Flutter · Shopify · WooCommerce · Stripe · OpenAI · Anthropic Claude · n8n · Make · WhatsApp Business · HubSpot · Cloudflare · AWS · Vercel
-
-The right tool for the job, never a stack of bloated plugins.
-
-## How working with us works
-
-1. **Understand.** A free 30 minute call. We look at what you have now, where customers or time are being lost, and what the right build is.
-2. **Design.** You see the plan, the design and the exact scope before anything is built.
-3. **Build.** Working software early, in short cycles, tested properly, on clear milestones.
-4. **Launch and run.** We launch it, watch the numbers, and keep improving it with you.
-
-Not sure where to start? Send your URL and get a free written audit within 24 hours, a clear priority checklist you keep with zero obligation.
-
-## Selected open source
-
-We publish some of the systems we build with, free to use.
-
-**[Advanced Loop System](https://github.com/scaleituk-star/advanced-loop-system)**
-An operating system for AI agent teams. Quality checks before anything ships, no duplicated work, clear results reporting. Scripts, tests, benchmarks and releases included.
+Other agencies ask you to trust the pitch. Here you can inspect the workshop. I publish the systems behind my client work, free to use.
 
 **[Lead Verification Gate](https://github.com/scaleituk-star/lead-verification-gate)**
-Checks whether an inbound business lead is real before anyone replies, using live public evidence. Built to protect sales teams from fraud and template spam.
+Checks whether an inbound business lead is real before anyone replies, using live public evidence. Built to stop sales teams wasting time on fraud and template spam.
 
-Want either system installed, customised and run for your business? That is exactly what we do for clients.
+**[Advanced Loop System](https://github.com/scaleituk-star/advanced-loop-system)**
+Checks and reporting for AI agent teams, so work is verified before it ships and never done twice. It is how one director delivers with the discipline of a team.
 
-## Start here
+Want either system installed, customised and run for your business? That is exactly the work I do for clients.
 
-Book a free 30 minute call: [calendly.com/scaleituk/30min](https://calendly.com/scaleituk/30min)
+## How it starts
 
-On the call we look at what you have now, where the leaks are, and the exact next step. You leave with a clear plan whether we work together or not. No pressure, and no price quote before we understand the job.
+1. **Call.** Thirty minutes on what you have now, where customers or time are leaking, and what should be built, automated or left alone.
+2. **Scope.** You see the design and the exact fixed scope before anything is built.
+3. **Build and run.** Working software early, launched, measured and improved with you.
 
-Website: [scaleituk.com](https://scaleituk.com) · LinkedIn: [Scale IT UK](https://www.linkedin.com/company/112292219/) · Instagram: [@scaleituk](https://www.instagram.com/scaleituk/)
+You leave the call with a clear plan whether we work together or not. No pressure. No price quote before I understand the job. If a build is not what you need, I will say so.
 
-<sub>Follow for new systems and releases. Star a project if it helps you.</sub>
+Not ready for a call? Send your website URL through [scaleituk.com](https://scaleituk.com) and I will reply with what I would fix first, and what I would leave alone.
+
+---
+
+**Have a system that should exist? [Book a free 30 minute call](https://calendly.com/scaleituk/30min)**
+
+<sub>[scaleituk.com](https://scaleituk.com) · [LinkedIn](https://www.linkedin.com/company/112292219/) · [Instagram](https://www.instagram.com/scaleituk/)</sub>
