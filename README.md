@@ -1,9 +1,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.png">
-  <img src="assets/banner-dark.png" alt="Scale IT UK" width="100%"/>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark-v2.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light-v2.png">
+  <img src="assets/banner-dark-v2.png" alt="Scale IT UK" width="100%"/>
 </picture>
 
 [![Website](https://img.shields.io/badge/Website-scaleituk.com-0e3a34?style=for-the-badge&logo=googlechrome&logoColor=white)](https://scaleituk.com)
