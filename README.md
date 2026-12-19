@@ -6,59 +6,60 @@
   <img src="assets/banner-dark-v2.png" alt="Scale IT UK" width="100%"/>
 </picture>
 
-[![Website](https://img.shields.io/badge/Website-scaleituk.com-0e3a34?style=for-the-badge&logo=googlechrome&logoColor=white)](https://scaleituk.com)
-[![Book a call](https://img.shields.io/badge/Book_a_free_30_minute_call-Calendly-006bff?style=for-the-badge&logo=calendly&logoColor=white)](https://calendly.com/scaleituk/30min)
+[![Website](https://img.shields.io/badge/Website-scaleituk.com-0A0A0F?style=for-the-badge&logo=googlechrome&logoColor=F97316)](https://scaleituk.com)
+[![Book a call](https://img.shields.io/badge/Book_a_free_30_minute_call-Calendly-F97316?style=for-the-badge&logo=calendly&logoColor=white)](https://calendly.com/scaleituk/30min)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Scale_IT_UK-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/company/112292219/)
 [![Instagram](https://img.shields.io/badge/Instagram-@scaleituk-e4405f?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/scaleituk/)
 
-**Director, Scale IT UK Ltd. Solo founded, runs delivery end to end.**
-Custom software, web and mobile apps, AI systems and e-commerce platforms for ambitious businesses.
-
 </div>
 
-## Open source
+## Scale IT UK
 
-| Project | What it does | Status |
+We design, build and run custom software and AI systems for ambitious businesses.
+
+Director led, solo founded, delivery run end to end. One accountable partner from first call to launch and beyond, based in Stoke-on-Trent and working across the UK.
+
+## What we do
+
+- **Web apps.** Fast, secure platforms built around how your business actually works. Dashboards, portals, booking systems, internal tools.
+- **Mobile apps.** iOS and Android products your customers keep on their home screen, designed properly and built to scale.
+- **Custom solutions.** The system no off the shelf product fits. We scope it, build it, and support it.
+- **E-commerce.** Stores that load fast and convert, with payments, stock and fulfilment joined up.
+- **AI agents.** Agents that answer, qualify, follow up and book, trained on your business and supervised properly.
+- **Automation systems.** The repetitive work removed. Leads, emails, invoices, reports and handovers running themselves.
+- **Paid advertising.** Campaigns built to bring profitable customers, tracked properly, improved every week.
+
+## How we work
+
+1. **Understand.** A free 30 minute call. We look at what you have now, where customers or time are being lost, and what the right build is.
+2. **Design.** You see the plan, the design and the exact scope before anything is built.
+3. **Build.** Short cycles, working software early, tested properly, no surprises.
+4. **Launch and run.** We launch it, watch the numbers, and keep improving it with you.
+
+No pressure on the call, and no price quote before we understand the job.
+
+## Selected open source
+
+We publish some of the systems we build with, free to use.
+
+| Project | What it does |  |
 |---|---|---|
-| **[Advanced Loop System](https://github.com/scaleituk-star/advanced-loop-system)** | Operating layer for AI agent teams. Council gates, loop keeper, parallel lanes, results only reporting. Scripts, tests, CI, benchmarks. | [![Release](https://img.shields.io/github/v/release/scaleituk-star/advanced-loop-system?style=flat-square&color=2dd4bf)](https://github.com/scaleituk-star/advanced-loop-system/releases) [![Stars](https://img.shields.io/github/stars/scaleituk-star/advanced-loop-system?style=flat-square&color=f59e0b)](https://github.com/scaleituk-star/advanced-loop-system/stargazers) [![CI](https://img.shields.io/github/actions/workflow/status/scaleituk-star/advanced-loop-system/ci.yml?style=flat-square&label=CI)](https://github.com/scaleituk-star/advanced-loop-system/actions) |
-| **Lead Verification Gate** | Checks whether an inbound business lead is real before anyone replies. Evidence lined verdict, anti spam by design. | In build, hard council gate before release |
+| **[Advanced Loop System](https://github.com/scaleituk-star/advanced-loop-system)** | A complete operating system for AI agent teams. Quality checks before anything ships, work tracked so nothing is duplicated, results reported clearly. Includes scripts, tests and benchmarks. | [![Release](https://img.shields.io/github/v/release/scaleituk-star/advanced-loop-system?style=flat-square&color=F97316)](https://github.com/scaleituk-star/advanced-loop-system/releases) [![Stars](https://img.shields.io/github/stars/scaleituk-star/advanced-loop-system?style=flat-square&color=F59E0B)](https://github.com/scaleituk-star/advanced-loop-system/stargazers) |
+| **[Lead Verification Gate](https://github.com/scaleituk-star/lead-verification-gate)** | Checks whether an inbound business lead is real before anyone replies, using live public evidence. Protects your team from fraud and template spam. | [![Release](https://img.shields.io/github/v/release/scaleituk-star/lead-verification-gate?style=flat-square&color=F97316)](https://github.com/scaleituk-star/lead-verification-gate/releases) [![Stars](https://img.shields.io/github/stars/scaleituk-star/lead-verification-gate?style=flat-square&color=F59E0B)](https://github.com/scaleituk-star/lead-verification-gate/stargazers) |
 
-```mermaid
-flowchart LR
-    A[Research] --> B[Council gate]
-    B -->|pass| C[Build with scripts and tests]
-    B -->|fail| D[Killed and logged]
-    C --> E[Benchmark and fresh install test]
-    E --> F[Release]
-    F --> G[Paid setup for businesses that want it done for them]
-```
+Want either system installed and run for your business? That is exactly what we do for clients.
 
-## How we build
-
-- **Advanced only.** Generic skills are killed before they ship.
-- **Measured, not claimed.** Tests, benchmarks and CI on every release.
-- **Anti spam.** No fake stars, no bulk anything, evidence over hype.
-- **Useful first.** Free core, paid setup only for businesses that want it installed and run for them.
-
-<details>
-<summary><b>Work with Scale IT UK</b></summary>
-
-<br/>
-
-Custom solutions, web and mobile apps, AI agents, automation systems, e-commerce platforms and paid advertising, designed, built and run end to end.
+## Work with us
 
 - Website: [scaleituk.com](https://scaleituk.com)
 - Free 30 minute call: [calendly.com/scaleituk/30min](https://calendly.com/scaleituk/30min)
-- Based in Stoke-on-Trent, working across the UK.
-
-On the call we look at what you have now, where customers are being lost, and the exact next step. No pressure, no price quote before we understand the job.
-
-</details>
+- LinkedIn: [Scale IT UK](https://www.linkedin.com/company/112292219/)
+- Instagram: [@scaleituk](https://www.instagram.com/scaleituk/)
 
 <div align="center">
 
-[![GitHub followers](https://img.shields.io/github/followers/scaleituk-star?style=for-the-badge&color=12264a&label=Follow%20for%20advanced%20open%20source)](https://github.com/scaleituk-star)
+[![GitHub followers](https://img.shields.io/github/followers/scaleituk-star?style=for-the-badge&color=0A0A0F&label=Follow%20Scale%20IT%20UK)](https://github.com/scaleituk-star)
 
-<sub>Star a project if it helps you. Follow for the next advanced release. Issues and ideas welcome, every one gets a reply.</sub>
+<sub>Follow for new systems and releases. Star a project if it helps you.</sub>
 
 </div>
