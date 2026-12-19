@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Scale IT UK" width="100%"/>
+<img src="assets/banner.png" alt="Scale IT UK" width="100%"/>
 
 [![Website](https://img.shields.io/badge/Website-scaleituk.com-0e3a34?style=for-the-badge&logo=googlechrome&logoColor=white)](https://scaleituk.com)
 [![Book a call](https://img.shields.io/badge/Book_a_free_30_minute_call-Calendly-006bff?style=for-the-badge&logo=calendly&logoColor=white)](https://calendly.com/scaleituk/30min)
