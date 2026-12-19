@@ -12,7 +12,7 @@
 [![Instagram](https://img.shields.io/badge/Instagram-@scaleituk-e4405f?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/scaleituk/)
 
 **Director, Scale IT UK Ltd. Solo founded, runs delivery end to end.**
-Websites, Shopify, Local SEO and AI automation that bring UK small businesses more customers.
+Custom software, web and mobile apps, AI systems and e-commerce platforms for ambitious businesses.
 
 </div>
 
@@ -45,7 +45,7 @@ flowchart LR
 
 <br/>
 
-Web design, web and mobile apps, Shopify and e-commerce, Local SEO and Google Maps, AI agents and automation for UK small businesses.
+Custom solutions, web and mobile apps, AI agents, automation and e-commerce platforms, designed, built and run end to end.
 
 - Website: [scaleituk.com](https://scaleituk.com)
 - Free 30 minute call: [calendly.com/scaleituk/30min](https://calendly.com/scaleituk/30min)
