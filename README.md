@@ -1,6 +1,10 @@
 <div align="center">
 
-<img src="assets/banner.png" alt="Scale IT UK" width="100%"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.png">
+  <img src="assets/banner-dark.png" alt="Scale IT UK" width="100%"/>
+</picture>
 
 [![Website](https://img.shields.io/badge/Website-scaleituk.com-0e3a34?style=for-the-badge&logo=googlechrome&logoColor=white)](https://scaleituk.com)
 [![Book a call](https://img.shields.io/badge/Book_a_free_30_minute_call-Calendly-006bff?style=for-the-badge&logo=calendly&logoColor=white)](https://calendly.com/scaleituk/30min)
@@ -41,7 +45,7 @@ flowchart LR
 
 <br/>
 
-Web design, Shopify and e-commerce, Local SEO and Google Maps, AI agents and automation for UK small businesses.
+Web design, web and mobile apps, Shopify and e-commerce, Local SEO and Google Maps, AI agents and automation for UK small businesses.
 
 - Website: [scaleituk.com](https://scaleituk.com)
 - Free 30 minute call: [calendly.com/scaleituk/30min](https://calendly.com/scaleituk/30min)
