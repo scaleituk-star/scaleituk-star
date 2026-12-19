@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="220" viewBox="0 0 1000 220">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#0b1020"><stop offset="0.55" stop-color="#12264a"/><stop offset="1" stop-color="#0e3a34"/>
+<animate attributeName="x1" values="0;0.35;0" dur="9s" repeatCount="indefinite"/>
+</linearGradient></defs>
+<rect width="1000" height="220" rx="18" fill="url(#g)"/>
+<circle cx="880" cy="40" r="90" fill="#2dd4bf" opacity="0.14"><animate attributeName="r" values="80;105;80" dur="7s" repeatCount="indefinite"/></circle>
+<circle cx="90" cy="190" r="70" fill="#60a5fa" opacity="0.16"><animate attributeName="r" values="60;85;60" dur="8s" repeatCount="indefinite"/></circle>
+<text x="60" y="92" font-family="Segoe UI, Arial, sans-serif" font-size="54" font-weight="700" fill="#ffffff">Scale IT UK</text>
+<text x="62" y="136" font-family="Segoe UI, Arial, sans-serif" font-size="25" fill="#cbd5e1">AI agents · Automation · Shopify · Web systems</text>
+<text x="62" y="174" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#5eead4">Advanced open source for UK small businesses</text>
+</svg>
