@@ -45,7 +45,7 @@ flowchart LR
 
 <br/>
 
-Custom solutions, web and mobile apps, AI agents, automation and e-commerce platforms, designed, built and run end to end.
+Custom solutions, web and mobile apps, AI agents, automation systems, e-commerce platforms and paid advertising, designed, built and run end to end.
 
 - Website: [scaleituk.com](https://scaleituk.com)
 - Free 30 minute call: [calendly.com/scaleituk/30min](https://calendly.com/scaleituk/30min)
