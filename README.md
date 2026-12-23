@@ -10,7 +10,7 @@
 
 The handoff is where the money leaks. One supplier builds the site. Another runs the ads. Nobody owns the follow-up. Enquiries land at 9pm, get answered at 9am, and the job goes to whoever replied first.
 
-Scale IT UK closes that gap. Run by its solo founder.
+Scale IT UK closes that gap. The company is run by a solo founder, so the person who scopes the work is the person who builds it, answers for it and stays with it.
 
 Based in Stoke-on-Trent and working with businesses across the UK, Scale IT UK connects the website or app, the advertising that feeds it, and the follow-up that turns enquiries into booked work. The problem, the build and the result stay joined up, so leads are answered quickly and nothing is lost between suppliers.
 
@@ -36,7 +36,7 @@ Here you can inspect the workshop. Scale IT UK publishes systems behind client w
 Checks whether an inbound business lead is real before anyone replies, using live public evidence. Built to stop sales teams wasting time on fraud and copied spam messages.
 
 **[Advanced Loop System](https://github.com/scaleituk-star/advanced-loop-system)**
-Checks and reporting for AI agent teams, so work is verified before it ships and never done twice. It is the checking discipline behind work that ships verified and is never done twice.
+Checks and reporting for AI agent teams, so work is verified before it ships and never done twice. 
 
 Want either system installed, customised and run for your business? That is exactly the work Scale IT UK does for clients.
 
