@@ -10,7 +10,7 @@
 
 The handoff is where the money leaks. One supplier builds the site. Another runs the ads. Nobody owns the follow-up. Enquiries land at 9pm, get answered at 9am, and the job goes to whoever replied first.
 
-Scale IT UK closes that gap.
+Scale IT UK closes that gap. Solo founded by Raj Shekhar Parmar.
 
 Based in Stoke-on-Trent and working with businesses across the UK, Scale IT UK connects the website or app, the advertising that feeds it, and the follow-up that turns enquiries into booked work. The problem, the build and the result stay joined up, so leads are answered quickly and nothing is lost between suppliers.
 
