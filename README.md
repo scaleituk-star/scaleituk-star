@@ -56,4 +56,4 @@ Not ready for a call? Email [info@scaleituk.com](mailto:info@scaleituk.com) with
 
 <sub>Stoke-on-Trent, UK · [scaleituk.com](https://scaleituk.com) · [info@scaleituk.com](mailto:info@scaleituk.com) · [LinkedIn](https://www.linkedin.com/company/scaleituk) · [Instagram](https://www.instagram.com/scaleituk/)</sub>
 
-Open source: [Axiom Ledger](https://github.com/scaleituk-star/axiom-ledger) · [BoundPlan](https://github.com/scaleituk-star/boundplan)
+Open source: [Shopify Agentic Readiness](https://github.com/scaleituk-star/shopify-agentic-readiness) · [BoundPlan](https://github.com/scaleituk-star/boundplan)
